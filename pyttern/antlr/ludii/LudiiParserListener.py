@@ -62,5 +62,23 @@ class LudiiParserListener(ParseTreeListener):
         pass
 
 
+    # Enter a parse tree produced by LudiiParser#simple_wildcard.
+    def enterSimple_wildcard(self, ctx:LudiiParser.Simple_wildcardContext):
+        pass
+
+    # Exit a parse tree produced by LudiiParser#simple_wildcard.
+    def exitSimple_wildcard(self, ctx:LudiiParser.Simple_wildcardContext):
+        pass
+
+
+    # Enter a parse tree produced by LudiiParser#list_wildcard.
+    def enterList_wildcard(self, ctx:LudiiParser.List_wildcardContext):
+        pass
+
+    # Exit a parse tree produced by LudiiParser#list_wildcard.
+    def exitList_wildcard(self, ctx:LudiiParser.List_wildcardContext):
+        pass
+
+
 
 del LudiiParser

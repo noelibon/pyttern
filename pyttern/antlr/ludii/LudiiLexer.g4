@@ -13,7 +13,11 @@ WS           : [ \t\r\n\u000C]+ -> skip;
 COMMENT      : '/*' .*? '*/'    -> skip;
 LINE_COMMENT : '//' ~[\r\n]*    -> skip;
 
-NAME         : STRING | NUMBER | REFERENCE | LITERAL ;
+// Wildcards
+LIST_WILDCARD : '?*' ;
+WILDCARD      : '?' ;
+
+NAME        : STRING | NUMBER | REFERENCE | LITERAL ;
 STRING       : '"' ( '\\' . | ~["] )* '"';
 LITERAL      : (~["\\\r\n(){}: ])+ ;
 NUMBER       : [0-9]+ ('.' [0-9]+)? ;

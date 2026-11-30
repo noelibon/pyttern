@@ -39,5 +39,15 @@ class LudiiParserVisitor(ParseTreeVisitor):
         return self.visitChildren(ctx)
 
 
+    # Visit a parse tree produced by LudiiParser#simple_wildcard.
+    def visitSimple_wildcard(self, ctx:LudiiParser.Simple_wildcardContext):
+        return self.visitChildren(ctx)
+
+
+    # Visit a parse tree produced by LudiiParser#list_wildcard.
+    def visitList_wildcard(self, ctx:LudiiParser.List_wildcardContext):
+        return self.visitChildren(ctx)
+
+
 
 del LudiiParser

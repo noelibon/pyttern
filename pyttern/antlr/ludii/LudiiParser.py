@@ -10,22 +10,26 @@ else:
 
 def serializedATN():
     return [
-        4,1,15,51,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,1,0,5,
-        0,14,8,0,10,0,12,0,17,9,0,1,0,1,0,1,1,1,1,1,1,1,1,1,1,1,2,1,2,5,
-        2,28,8,2,10,2,12,2,31,9,2,1,3,1,3,1,3,1,3,1,4,1,4,1,4,3,4,40,8,4,
-        1,5,1,5,5,5,44,8,5,10,5,12,5,47,9,5,1,5,1,5,1,5,0,0,6,0,2,4,6,8,
-        10,0,0,50,0,15,1,0,0,0,2,20,1,0,0,0,4,29,1,0,0,0,6,32,1,0,0,0,8,
-        39,1,0,0,0,10,41,1,0,0,0,12,14,3,2,1,0,13,12,1,0,0,0,14,17,1,0,0,
-        0,15,13,1,0,0,0,15,16,1,0,0,0,16,18,1,0,0,0,17,15,1,0,0,0,18,19,
-        5,0,0,1,19,1,1,0,0,0,20,21,5,1,0,0,21,22,5,11,0,0,22,23,3,4,2,0,
-        23,24,5,2,0,0,24,3,1,0,0,0,25,28,3,6,3,0,26,28,3,8,4,0,27,25,1,0,
-        0,0,27,26,1,0,0,0,28,31,1,0,0,0,29,27,1,0,0,0,29,30,1,0,0,0,30,5,
-        1,0,0,0,31,29,1,0,0,0,32,33,5,11,0,0,33,34,5,3,0,0,34,35,3,8,4,0,
-        35,7,1,0,0,0,36,40,3,2,1,0,37,40,3,10,5,0,38,40,5,11,0,0,39,36,1,
-        0,0,0,39,37,1,0,0,0,39,38,1,0,0,0,40,9,1,0,0,0,41,45,5,6,0,0,42,
-        44,3,8,4,0,43,42,1,0,0,0,44,47,1,0,0,0,45,43,1,0,0,0,45,46,1,0,0,
-        0,46,48,1,0,0,0,47,45,1,0,0,0,48,49,5,7,0,0,49,11,1,0,0,0,5,15,27,
-        29,39,45
+        4,1,17,65,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,
+        6,2,7,7,7,1,0,5,0,18,8,0,10,0,12,0,21,9,0,1,0,1,0,1,1,1,1,1,1,3,
+        1,28,8,1,1,1,1,1,1,1,1,2,1,2,1,2,5,2,36,8,2,10,2,12,2,39,9,2,1,3,
+        1,3,1,3,1,3,1,4,1,4,1,4,1,4,3,4,49,8,4,1,5,1,5,1,5,5,5,54,8,5,10,
+        5,12,5,57,9,5,1,5,1,5,1,6,1,6,1,7,1,7,1,7,0,0,8,0,2,4,6,8,10,12,
+        14,0,0,66,0,19,1,0,0,0,2,24,1,0,0,0,4,37,1,0,0,0,6,40,1,0,0,0,8,
+        48,1,0,0,0,10,50,1,0,0,0,12,60,1,0,0,0,14,62,1,0,0,0,16,18,3,2,1,
+        0,17,16,1,0,0,0,18,21,1,0,0,0,19,17,1,0,0,0,19,20,1,0,0,0,20,22,
+        1,0,0,0,21,19,1,0,0,0,22,23,5,0,0,1,23,1,1,0,0,0,24,27,5,1,0,0,25,
+        28,5,13,0,0,26,28,3,12,6,0,27,25,1,0,0,0,27,26,1,0,0,0,28,29,1,0,
+        0,0,29,30,3,4,2,0,30,31,5,2,0,0,31,3,1,0,0,0,32,36,3,6,3,0,33,36,
+        3,8,4,0,34,36,3,14,7,0,35,32,1,0,0,0,35,33,1,0,0,0,35,34,1,0,0,0,
+        36,39,1,0,0,0,37,35,1,0,0,0,37,38,1,0,0,0,38,5,1,0,0,0,39,37,1,0,
+        0,0,40,41,5,13,0,0,41,42,5,3,0,0,42,43,3,8,4,0,43,7,1,0,0,0,44,49,
+        3,2,1,0,45,49,3,10,5,0,46,49,5,13,0,0,47,49,3,12,6,0,48,44,1,0,0,
+        0,48,45,1,0,0,0,48,46,1,0,0,0,48,47,1,0,0,0,49,9,1,0,0,0,50,55,5,
+        6,0,0,51,54,3,8,4,0,52,54,3,14,7,0,53,51,1,0,0,0,53,52,1,0,0,0,54,
+        57,1,0,0,0,55,53,1,0,0,0,55,56,1,0,0,0,56,58,1,0,0,0,57,55,1,0,0,
+        0,58,59,5,7,0,0,59,11,1,0,0,0,60,61,5,12,0,0,61,13,1,0,0,0,62,63,
+        5,11,0,0,63,15,1,0,0,0,7,19,27,35,37,48,53,55
     ]
 
 class LudiiParser ( Parser ):
@@ -39,12 +43,13 @@ class LudiiParser ( Parser ):
     sharedContextCache = PredictionContextCache()
 
     literalNames = [ "<INVALID>", "'('", "')'", "':'", "','", "';'", "'{'", 
-                     "'}'" ]
+                     "'}'", "<INVALID>", "<INVALID>", "<INVALID>", "'?*'", 
+                     "'?'" ]
 
     symbolicNames = [ "<INVALID>", "LPAREN", "RPAREN", "COLON", "COMMA", 
                       "SEMI_COLON", "LBRACE", "RBRACE", "WS", "COMMENT", 
-                      "LINE_COMMENT", "NAME", "STRING", "LITERAL", "NUMBER", 
-                      "REFERENCE" ]
+                      "LINE_COMMENT", "LIST_WILDCARD", "WILDCARD", "NAME", 
+                      "STRING", "LITERAL", "NUMBER", "REFERENCE" ]
 
     RULE_file_input = 0
     RULE_function = 1
@@ -52,9 +57,11 @@ class LudiiParser ( Parser ):
     RULE_named_argument = 3
     RULE_argument = 4
     RULE_lst = 5
+    RULE_simple_wildcard = 6
+    RULE_list_wildcard = 7
 
     ruleNames =  [ "file_input", "function", "args", "named_argument", "argument", 
-                   "lst" ]
+                   "lst", "simple_wildcard", "list_wildcard" ]
 
     EOF = Token.EOF
     LPAREN=1
@@ -67,11 +74,13 @@ class LudiiParser ( Parser ):
     WS=8
     COMMENT=9
     LINE_COMMENT=10
-    NAME=11
-    STRING=12
-    LITERAL=13
-    NUMBER=14
-    REFERENCE=15
+    LIST_WILDCARD=11
+    WILDCARD=12
+    NAME=13
+    STRING=14
+    LITERAL=15
+    NUMBER=16
+    REFERENCE=17
 
     def __init__(self, input:TokenStream, output:TextIO = sys.stdout):
         super().__init__(input, output)
@@ -126,17 +135,17 @@ class LudiiParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 15
+            self.state = 19
             self._errHandler.sync(self)
             _la = self._input.LA(1)
             while _la==1:
-                self.state = 12
+                self.state = 16
                 self.function()
-                self.state = 17
+                self.state = 21
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
-            self.state = 18
+            self.state = 22
             self.match(LudiiParser.EOF)
         except RecognitionException as re:
             localctx.exception = re
@@ -157,15 +166,19 @@ class LudiiParser ( Parser ):
         def LPAREN(self):
             return self.getToken(LudiiParser.LPAREN, 0)
 
-        def NAME(self):
-            return self.getToken(LudiiParser.NAME, 0)
-
         def args(self):
             return self.getTypedRuleContext(LudiiParser.ArgsContext,0)
 
 
         def RPAREN(self):
             return self.getToken(LudiiParser.RPAREN, 0)
+
+        def NAME(self):
+            return self.getToken(LudiiParser.NAME, 0)
+
+        def simple_wildcard(self):
+            return self.getTypedRuleContext(LudiiParser.Simple_wildcardContext,0)
+
 
         def getRuleIndex(self):
             return LudiiParser.RULE_function
@@ -193,13 +206,25 @@ class LudiiParser ( Parser ):
         self.enterRule(localctx, 2, self.RULE_function)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 20
+            self.state = 24
             self.match(LudiiParser.LPAREN)
-            self.state = 21
-            self.match(LudiiParser.NAME)
-            self.state = 22
+            self.state = 27
+            self._errHandler.sync(self)
+            token = self._input.LA(1)
+            if token in [13]:
+                self.state = 25
+                self.match(LudiiParser.NAME)
+                pass
+            elif token in [12]:
+                self.state = 26
+                self.simple_wildcard()
+                pass
+            else:
+                raise NoViableAltException(self)
+
+            self.state = 29
             self.args()
-            self.state = 23
+            self.state = 30
             self.match(LudiiParser.RPAREN)
         except RecognitionException as re:
             localctx.exception = re
@@ -231,6 +256,13 @@ class LudiiParser ( Parser ):
                 return self.getTypedRuleContext(LudiiParser.ArgumentContext,i)
 
 
+        def list_wildcard(self, i:int=None):
+            if i is None:
+                return self.getTypedRuleContexts(LudiiParser.List_wildcardContext)
+            else:
+                return self.getTypedRuleContext(LudiiParser.List_wildcardContext,i)
+
+
         def getRuleIndex(self):
             return LudiiParser.RULE_args
 
@@ -258,25 +290,30 @@ class LudiiParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 29
+            self.state = 37
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 2114) != 0):
-                self.state = 27
+            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 14402) != 0):
+                self.state = 35
                 self._errHandler.sync(self)
-                la_ = self._interp.adaptivePredict(self._input,1,self._ctx)
+                la_ = self._interp.adaptivePredict(self._input,2,self._ctx)
                 if la_ == 1:
-                    self.state = 25
+                    self.state = 32
                     self.named_argument()
                     pass
 
                 elif la_ == 2:
-                    self.state = 26
+                    self.state = 33
                     self.argument()
                     pass
 
+                elif la_ == 3:
+                    self.state = 34
+                    self.list_wildcard()
+                    pass
 
-                self.state = 31
+
+                self.state = 39
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
@@ -332,11 +369,11 @@ class LudiiParser ( Parser ):
         self.enterRule(localctx, 6, self.RULE_named_argument)
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 32
+            self.state = 40
             self.match(LudiiParser.NAME)
-            self.state = 33
+            self.state = 41
             self.match(LudiiParser.COLON)
-            self.state = 34
+            self.state = 42
             self.argument()
         except RecognitionException as re:
             localctx.exception = re
@@ -365,6 +402,10 @@ class LudiiParser ( Parser ):
         def NAME(self):
             return self.getToken(LudiiParser.NAME, 0)
 
+        def simple_wildcard(self):
+            return self.getTypedRuleContext(LudiiParser.Simple_wildcardContext,0)
+
+
         def getRuleIndex(self):
             return LudiiParser.RULE_argument
 
@@ -390,23 +431,28 @@ class LudiiParser ( Parser ):
         localctx = LudiiParser.ArgumentContext(self, self._ctx, self.state)
         self.enterRule(localctx, 8, self.RULE_argument)
         try:
-            self.state = 39
+            self.state = 48
             self._errHandler.sync(self)
             token = self._input.LA(1)
             if token in [1]:
                 self.enterOuterAlt(localctx, 1)
-                self.state = 36
+                self.state = 44
                 self.function()
                 pass
             elif token in [6]:
                 self.enterOuterAlt(localctx, 2)
-                self.state = 37
+                self.state = 45
                 self.lst()
                 pass
-            elif token in [11]:
+            elif token in [13]:
                 self.enterOuterAlt(localctx, 3)
-                self.state = 38
+                self.state = 46
                 self.match(LudiiParser.NAME)
+                pass
+            elif token in [12]:
+                self.enterOuterAlt(localctx, 4)
+                self.state = 47
+                self.simple_wildcard()
                 pass
             else:
                 raise NoViableAltException(self)
@@ -440,6 +486,13 @@ class LudiiParser ( Parser ):
                 return self.getTypedRuleContext(LudiiParser.ArgumentContext,i)
 
 
+        def list_wildcard(self, i:int=None):
+            if i is None:
+                return self.getTypedRuleContexts(LudiiParser.List_wildcardContext)
+            else:
+                return self.getTypedRuleContext(LudiiParser.List_wildcardContext,i)
+
+
         def getRuleIndex(self):
             return LudiiParser.RULE_lst
 
@@ -467,20 +520,126 @@ class LudiiParser ( Parser ):
         self._la = 0 # Token type
         try:
             self.enterOuterAlt(localctx, 1)
-            self.state = 41
+            self.state = 50
             self.match(LudiiParser.LBRACE)
-            self.state = 45
+            self.state = 55
             self._errHandler.sync(self)
             _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 2114) != 0):
-                self.state = 42
-                self.argument()
-                self.state = 47
+            while (((_la) & ~0x3f) == 0 and ((1 << _la) & 14402) != 0):
+                self.state = 53
+                self._errHandler.sync(self)
+                token = self._input.LA(1)
+                if token in [1, 6, 12, 13]:
+                    self.state = 51
+                    self.argument()
+                    pass
+                elif token in [11]:
+                    self.state = 52
+                    self.list_wildcard()
+                    pass
+                else:
+                    raise NoViableAltException(self)
+
+                self.state = 57
                 self._errHandler.sync(self)
                 _la = self._input.LA(1)
 
-            self.state = 48
+            self.state = 58
             self.match(LudiiParser.RBRACE)
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class Simple_wildcardContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+
+        def WILDCARD(self):
+            return self.getToken(LudiiParser.WILDCARD, 0)
+
+        def getRuleIndex(self):
+            return LudiiParser.RULE_simple_wildcard
+
+        def enterRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "enterSimple_wildcard" ):
+                listener.enterSimple_wildcard(self)
+
+        def exitRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "exitSimple_wildcard" ):
+                listener.exitSimple_wildcard(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitSimple_wildcard" ):
+                return visitor.visitSimple_wildcard(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+
+    def simple_wildcard(self):
+
+        localctx = LudiiParser.Simple_wildcardContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 12, self.RULE_simple_wildcard)
+        try:
+            self.enterOuterAlt(localctx, 1)
+            self.state = 60
+            self.match(LudiiParser.WILDCARD)
+        except RecognitionException as re:
+            localctx.exception = re
+            self._errHandler.reportError(self, re)
+            self._errHandler.recover(self, re)
+        finally:
+            self.exitRule()
+        return localctx
+
+
+    class List_wildcardContext(ParserRuleContext):
+        __slots__ = 'parser'
+
+        def __init__(self, parser, parent:ParserRuleContext=None, invokingState:int=-1):
+            super().__init__(parent, invokingState)
+            self.parser = parser
+
+        def LIST_WILDCARD(self):
+            return self.getToken(LudiiParser.LIST_WILDCARD, 0)
+
+        def getRuleIndex(self):
+            return LudiiParser.RULE_list_wildcard
+
+        def enterRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "enterList_wildcard" ):
+                listener.enterList_wildcard(self)
+
+        def exitRule(self, listener:ParseTreeListener):
+            if hasattr( listener, "exitList_wildcard" ):
+                listener.exitList_wildcard(self)
+
+        def accept(self, visitor:ParseTreeVisitor):
+            if hasattr( visitor, "visitList_wildcard" ):
+                return visitor.visitList_wildcard(self)
+            else:
+                return visitor.visitChildren(self)
+
+
+
+
+    def list_wildcard(self):
+
+        localctx = LudiiParser.List_wildcardContext(self, self._ctx, self.state)
+        self.enterRule(localctx, 14, self.RULE_list_wildcard)
+        try:
+            self.enterOuterAlt(localctx, 1)
+            self.state = 62
+            self.match(LudiiParser.LIST_WILDCARD)
         except RecognitionException as re:
             localctx.exception = re
             self._errHandler.reportError(self, re)

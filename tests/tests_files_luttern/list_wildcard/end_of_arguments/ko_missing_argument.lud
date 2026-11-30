@@ -1,0 +1,5 @@
+(game "ko_missing_argument"
+    (rules
+        (end (if (is Line) (result Mover Win)))
+    )
+)

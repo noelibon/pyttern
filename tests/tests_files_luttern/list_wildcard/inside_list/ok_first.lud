@@ -1,0 +1,8 @@
+(game "ok_first"
+    (rules
+        (end {
+            (if (is Line 3) (result Mover Win))
+            (if (no Moves Next) (result Next Win))
+        })
+    )
+)

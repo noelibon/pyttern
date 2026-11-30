@@ -1,0 +1,5 @@
+(game "ko_two_conditions"
+    (rules
+        (end (if (is Line 3) (no Moves Next) (result Mover Win)))
+    )
+)

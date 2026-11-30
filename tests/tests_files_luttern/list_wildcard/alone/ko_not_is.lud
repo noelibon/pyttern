@@ -1,0 +1,5 @@
+(game "ko_not_is"
+    (rules
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

@@ -1,0 +1,5 @@
+(game "ok_two_extra"
+    (rules
+        (end (if (is Line 3 Mover Orthogonal) (result Mover Win)))
+    )
+)

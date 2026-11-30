@@ -1,0 +1,5 @@
+(game "ok_other_function"
+    (rules
+        (end (if (was Line 3) (result Mover Win)))
+    )
+)

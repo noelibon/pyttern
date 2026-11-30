@@ -1,0 +1,1 @@
+(end (if (is ?*) (result ?*)))

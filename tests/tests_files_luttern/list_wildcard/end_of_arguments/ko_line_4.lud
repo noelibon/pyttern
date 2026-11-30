@@ -1,0 +1,5 @@
+(game "ko_line_4"
+    (rules
+        (end (if (is Line 4) (result Mover Win)))
+    )
+)

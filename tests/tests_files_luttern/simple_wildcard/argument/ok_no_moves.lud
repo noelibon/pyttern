@@ -1,0 +1,5 @@
+(game "ok_no_moves"
+    (rules
+        (end (if (no Moves Next) (result Mover Win)))
+    )
+)

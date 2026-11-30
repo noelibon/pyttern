@@ -1,0 +1,7 @@
+(game "ok_only"
+    (rules
+        (end {
+            (if (is Line 3) (result Mover Win))
+        })
+    )
+)

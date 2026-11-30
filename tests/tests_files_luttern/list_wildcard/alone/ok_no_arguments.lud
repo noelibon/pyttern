@@ -1,0 +1,5 @@
+(game "ok_no_arguments"
+    (rules
+        (end (if (is) (result)))
+    )
+)

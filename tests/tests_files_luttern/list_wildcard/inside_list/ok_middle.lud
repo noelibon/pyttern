@@ -1,0 +1,9 @@
+(game "ok_middle"
+    (rules
+        (end {
+            (if (is Line 4) (result Mover Win))
+            (if (is Line 3) (result Mover Loss))
+            (if (no Moves Next) (result Next Win))
+        })
+    )
+)

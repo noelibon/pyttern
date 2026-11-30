@@ -4,13 +4,7 @@ from pyttern.language_processors import LudiiProcessor
 
 GAMES = Path(__file__).parent / "tests_files" / "parse"
 
-PATTERN = """
-(end
-    (if ?
-        (result Mover Win)
-    )
-)
-"""
+TIC_TAC_TOE_END = "(end (if (is Line 3) (result Mover Win)))"
 
 
 def text(node):
@@ -21,11 +15,16 @@ def find(pattern, game):
     processor = LudiiProcessor()
     pda = processor.create_pda(processor.generate_tree_from_code(pattern))
     code_tree = processor.generate_tree_from_file(GAMES / game)
-    return [(text(node), {k: text(v) for k, v in bindings.items()})
-            for node, bindings in processor.find_matches(pda, code_tree)]
+    return [(text(node), bindings) for node, bindings in processor.find_matches(pda, code_tree)]
 
 
-def test_tic_tac_toe():
-    assert find(PATTERN, "Tic-Tac-Toe.lud") == [
-        ("(end (if (is Line 3) (result Mover Win)))", {"?1": "(is Line 3)"})
-    ]
+def test_wildcard_argument():
+    assert find("(end (if ? (result Mover Win)))", "Tic-Tac-Toe.lud") == [(TIC_TAC_TOE_END, {})]
+
+
+def test_wildcard_function_name():
+    assert find("(end (if (? Line 3) (result Mover Win)))", "Tic-Tac-Toe.lud") == [(TIC_TAC_TOE_END, {})]
+
+
+def test_no_match():
+    assert find("(end (if ? (result Mover Loss)))", "Tic-Tac-Toe.lud") == []
